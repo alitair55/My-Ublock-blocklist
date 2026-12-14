@@ -880,3 +880,5 @@
 ||www.liveinternet.ru^
 ||maximum-xxx.ru^
 ||trickybird.com^
+||cs-us.ipstar.io^
+||ipflare.com^

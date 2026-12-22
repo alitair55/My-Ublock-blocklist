@@ -882,3 +882,6 @@
 ||trickybird.com^
 ||cs-us.ipstar.io^
 ||ipflare.com^
+||il.proxfree.net^
+||proxfree.net^
+||onlineproxy.io^

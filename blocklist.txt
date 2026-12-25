@@ -885,3 +885,5 @@
 ||il.proxfree.net^
 ||proxfree.net^
 ||onlineproxy.io^
+||faphouse.com^
+||ic-nss.flixcdn.com^

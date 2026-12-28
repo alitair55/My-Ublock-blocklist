@@ -890,3 +890,4 @@
 ||movie-planner.ru^
 ||moniquefuentesweb.com^
 ||monique-fuentes.com^
+||star.sang.workers.dev^

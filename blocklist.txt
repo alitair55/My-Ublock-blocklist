@@ -255,7 +255,7 @@
 ||insanebiography.com^
 ||instantunblock.com^
 ||interesnoe.me^
-||ipv4.google.com^
+#||ipv4.google.com^
 ||isabellachrystin.com^
 ||isla-de-muerta.com^
 ||ivy-lebelle.com^

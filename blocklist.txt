@@ -255,7 +255,7 @@
 ||insanebiography.com^
 ||instantunblock.com^
 ||interesnoe.me^
-#||ipv4.google.com^
+||ipv4.google.com^
 ||isabellachrystin.com^
 ||isla-de-muerta.com^
 ||ivy-lebelle.com^
@@ -879,7 +879,7 @@
 ||onaclouds.com^
 ||www.liveinternet.ru^
 ||maximum-xxx.ru^
-||trickybird.com^
+||trickybird.com^F
 ||cs-us.ipstar.io^
 ||ipflare.com^
 ||il.proxfree.net^
@@ -891,3 +891,4 @@
 ||moniquefuentesweb.com^
 ||monique-fuentes.com^
 ||star.sang.workers.dev^
+||xxx.rus-ozvuchka.com^
